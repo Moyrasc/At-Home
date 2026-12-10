@@ -24,7 +24,7 @@
   "author": "Noe Sola",
   "license": "ISC",
   "dependencies": {
-    "bcrypt": "^5.1.0",
+    "bcrypt": "^6.0.0",
     "cookie-parser": "^1.4.6",
     "csrf-csrf": "^2.2.4",
     "csurf": "^1.11.0",
