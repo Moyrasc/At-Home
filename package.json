@@ -34,7 +34,7 @@
     "express-validator": "^7.0.1",
     "jsonwebtoken": "^9.0.0",
     "multer": "^2.4.0",
-    "mysql2": "^3.9.8",
+    "mysql2": "^3.23.1",
     "nodemailer": "^10.0.9",
     "nodemon": "^2.0.22",
     "pug": "^3.0.3",
